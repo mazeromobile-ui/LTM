@@ -1,0 +1,51 @@
+:root {
+  --bg-canvas: #f8f9fb;
+  --bg-surface: #ffffff;
+  --bg-pill: #f9fafb;
+
+  --text-primary: #111827;
+  --text-secondary: #64748b;
+  --text-muted: #6b7280;
+
+  --border-subtle: #e5e7eb;
+  --border-control: #d1d5db;
+
+  --brand-primary: #5558e6;
+  --brand-primary-hover: #474ad4;
+  --brand-outline-hover: #eef0ff;
+
+  --amber-icon: #d97706;
+  --blue-icon: #0ea5e9;
+
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.02);
+
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: inherit;
+}
