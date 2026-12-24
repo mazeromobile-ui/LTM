@@ -3,6 +3,9 @@ import LandingPage from './pages/LandingPage';
 import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
 import DashboardPage from './pages/DashboardPage';
+import MyFilesPage from './pages/MyFilesPage';
+import SharedFilesPage from './pages/SharedFilesPage';
+import PersonalProfilePage from './pages/PersonalProfilePage';
 
 export default function App() {
   const [page, setPage] = useState('landing');
@@ -28,7 +31,43 @@ export default function App() {
   }
 
   if (page === 'dashboard') {
-    return <DashboardPage onBackHome={() => setPage('landing')} />;
+    return (
+      <DashboardPage
+        onNavigate={setPage}
+        onBackHome={() => setPage('dashboard')}
+        onLogout={() => setPage('landing')}
+      />
+    );
+  }
+
+  if (page === 'my-files') {
+    return (
+      <MyFilesPage
+        onNavigate={setPage}
+        onBackHome={() => setPage('dashboard')}
+        onLogout={() => setPage('landing')}
+      />
+    );
+  }
+
+  if (page === 'shared-files') {
+    return (
+      <SharedFilesPage
+        onNavigate={setPage}
+        onBackHome={() => setPage('dashboard')}
+        onLogout={() => setPage('landing')}
+      />
+    );
+  }
+
+  if (page === 'profile') {
+    return (
+      <PersonalProfilePage
+        onNavigate={setPage}
+        onBackHome={() => setPage('dashboard')}
+        onLogout={() => setPage('landing')}
+      />
+    );
   }
 
   return (
